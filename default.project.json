@@ -1,38 +1,33 @@
 {
-  "tree": {
-    "StarterPlayer": {
-      "$className": "StarterPlayer",
-      "StarterPlayerScripts": {
-        "LiminalHorror": {
-          "$ignoreUnknownInstances": true,
-          "$path": "src/client"
-        },
-        "$className": "StarterPlayerScripts",
-        "$ignoreUnknownInstances": true
-      },
-      "$ignoreUnknownInstances": true
-    },
-    "ReplicatedStorage": {
-      "LiminalHorror": {
-        "$ignoreUnknownInstances": true,
-        "$path": "src/shared"
-      },
-      "$className": "ReplicatedStorage",
-      "$ignoreUnknownInstances": true
-    },
-    "$className": "DataModel",
-    "$ignoreUnknownInstances": true,
-    "ServerScriptService": {
-      "LiminalHorror": {
-        "$ignoreUnknownInstances": true,
-        "$path": "src/server"
-      },
-      "$className": "ServerScriptService",
-      "$ignoreUnknownInstances": true
-    }
-  },
+  "name": "Liminal Horror",
   "servePlaceIds": [
     73004950344447
   ],
-  "name": "Liminal Horror"
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$path": "replicated.project.json"
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Main": {
+        "$path": "src/ServerScriptService/Main.server.luau"
+      },
+      "Services": {
+        "$className": "Folder",
+        "InteractionService": {
+          "$path": "src/ServerScriptService/Services/InteractionService",
+          "$ignoreUnknownInstances": true
+        }
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$path": "src/StarterPlayer/StarterPlayerScripts",
+        "$ignoreUnknownInstances": true
+      }
+    }
+  }
 }

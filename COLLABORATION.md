@@ -1,9 +1,13 @@
-# Team Create workflow
+# Team Create and Rojo
 
-Use Rojo 7.8.1 with place 73004950344447. Run rojo serve from this directory. Only one teammate should connect a sync server to the shared place at a time. Disconnect before switching branches or handing off.
+Studio is authoritative. Follow [AGENTS.md](AGENTS.md) and export each tested step to src. Use a branch for review. Editing GitHub does not update Team Create.
 
-Preview changes before connecting. Expect LiminalHorror folders in ServerScriptService, ReplicatedStorage and StarterPlayerScripts. Cancel if unrelated changes appear. Keep maps, terrain and lighting in Studio.
+## Verify the script snapshot
 
-Use src/server for .server.luau scripts, src/client for .client.luau scripts and src/shared for shared .luau modules. Keep secrets out of replicated code. Edit managed scripts on disk. Unknown instances are preserved, so review stale files after renaming or removing scripts.
+From the repository root with Rojo 7.8.1, run `rojo build default.project.json -o check.rbxlx`. This creates a script-only place. Never publish it over the shared game. It omits the map, tags, server authority settings and camera settings.
 
-Use separate Git branches and review changes before merging. Sync the agreed version from one machine. Git only tracks files checked into this repository.
+The main project maps ServerScriptService and StarterPlayerScripts with legacy script classes. The nested replicated.project.json uses modern run contexts so Simulation.Client and Simulation.Server are Scripts. Keep both project files together. When adding new services, check that the build includes them.
+
+## Optional live sync
+
+Use only after coordinating with the Studio integrator. Export current Studio changes first, compare with Git and resolve differences. Run `rojo serve default.project.json` from one machine. Preview changes in the plugin on port 34872 for place 73004950344447. Cancel unexpected replacements or deletions. Disconnect before changing branches. Rojo can overwrite newer Studio scripts.
