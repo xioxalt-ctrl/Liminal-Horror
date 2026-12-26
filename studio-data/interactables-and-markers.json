@@ -1,0 +1,898 @@
+{
+ "Interactables": [
+  {
+   "Attributes": [],
+   "Name": "Breaker_01",
+   "Position": [
+    140,
+    5,
+    111.19999694824219
+   ],
+   "Size": [
+    3,
+    4,
+    0.6000000238418579
+   ],
+   "Tags": [
+    "Breaker"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "BadgeReader_01",
+   "Position": [
+    24.700000762939453,
+    4.5,
+    15.600000381469727
+   ],
+   "Size": [
+    0.30000001192092896,
+    1.2000000476837158,
+    0.800000011920929
+   ],
+   "Tags": [
+    "BadgeReader"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "ItemType": "Badge",
+    "OwnerName": "R. Okafor"
+   },
+   "Name": "Badge_01",
+   "Position": [
+    33.599998474121094,
+    3.9200000762939453,
+    8.600000381469727
+   ],
+   "Size": [
+    0.699999988079071,
+    0.07999999821186066,
+    1
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "ItemType": "Badge",
+    "OwnerName": "M. Vale"
+   },
+   "Name": "Badge_02",
+   "Position": [
+    79,
+    3.9200000762939453,
+    53.400001525878906
+   ],
+   "Size": [
+    0.699999988079071,
+    0.07999999821186066,
+    1
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "ItemType": "Badge",
+    "OwnerName": "T. Lindqvist"
+   },
+   "Name": "Badge_03",
+   "Position": [
+    140.5,
+    3.9200000762939453,
+    7.400000095367432
+   ],
+   "Size": [
+    0.699999988079071,
+    0.07999999821186066,
+    1
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "ItemType": "Battery"
+   },
+   "Name": "Battery_01",
+   "Position": [
+    57.5,
+    3.950000047683716,
+    8.899999618530273
+   ],
+   "Size": [
+    0.44999998807907104,
+    0.44999998807907104,
+    0.8999999761581421
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "ItemType": "Battery"
+   },
+   "Name": "Battery_02",
+   "Position": [
+    128,
+    7.099999904632568,
+    1.2999999523162842
+   ],
+   "Size": [
+    0.44999998807907104,
+    0.44999998807907104,
+    0.8999999761581421
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "ItemType": "Battery"
+   },
+   "Name": "Battery_03",
+   "Position": [
+    24,
+    3.799999952316284,
+    109.4000015258789
+   ],
+   "Size": [
+    0.44999998807907104,
+    0.44999998807907104,
+    0.8999999761581421
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "ItemType": "Battery"
+   },
+   "Name": "Battery_04",
+   "Position": [
+    141,
+    7.199999809265137,
+    74.4000015258789
+   ],
+   "Size": [
+    0.44999998807907104,
+    0.44999998807907104,
+    0.8999999761581421
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "Document_Notice",
+   "Position": [
+    45,
+    3.9200000762939453,
+    8.600000381469727
+   ],
+   "Size": [
+    1.2000000476837158,
+    0.05000000074505806,
+    1.600000023841858
+   ],
+   "Tags": [
+    "Document"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "Document_StaffList",
+   "Position": [
+    138,
+    3.9200000762939453,
+    7.599999904632568
+   ],
+   "Size": [
+    1.2000000476837158,
+    0.05000000074505806,
+    1.600000023841858
+   ],
+   "Tags": [
+    "Document"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "Document_SeatingPlan",
+   "Position": [
+    108,
+    3.799999952316284,
+    14
+   ],
+   "Size": [
+    1.2000000476837158,
+    0.05000000074505806,
+    1.600000023841858
+   ],
+   "Tags": [
+    "Document"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "Document_HiddenNote",
+   "Position": [
+    112,
+    3.799999952316284,
+    60
+   ],
+   "Size": [
+    1.2000000476837158,
+    0.05000000074505806,
+    1.600000023841858
+   ],
+   "Tags": [
+    "Document"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "IsLandmark": true,
+    "ItemType": "Battery"
+   },
+   "Name": "Battery_05",
+   "Position": [
+    204,
+    0.25,
+    47
+   ],
+   "Size": [
+    0.44999998807907104,
+    0.44999998807907104,
+    0.8999999761581421
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "IsLandmark": true,
+    "ItemType": "Battery"
+   },
+   "Name": "Battery_06",
+   "Position": [
+    191.5,
+    0.25,
+    82
+   ],
+   "Size": [
+    0.44999998807907104,
+    0.44999998807907104,
+    0.8999999761581421
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsAvailable": true,
+    "IsLandmark": true,
+    "ItemType": "Battery"
+   },
+   "Name": "Battery_07",
+   "Position": [
+    20,
+    2.5999999046325684,
+    132
+   ],
+   "Size": [
+    0.44999998807907104,
+    0.44999998807907104,
+    0.8999999761581421
+   ],
+   "Tags": [
+    "Pickup"
+   ]
+  }
+ ],
+ "Markers": [
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_01",
+   "Position": [
+    8,
+    1,
+    38
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_02",
+   "Position": [
+    50,
+    1,
+    38
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_03",
+   "Position": [
+    100,
+    1,
+    38
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_04",
+   "Position": [
+    154,
+    1,
+    38
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_05",
+   "Position": [
+    50,
+    1,
+    24
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_06",
+   "Position": [
+    84,
+    1,
+    27
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_07",
+   "Position": [
+    108,
+    1,
+    27
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_08",
+   "Position": [
+    140,
+    1,
+    22
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_09",
+   "Position": [
+    6,
+    1,
+    60
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_10",
+   "Position": [
+    50,
+    1,
+    49
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_11",
+   "Position": [
+    96,
+    1,
+    60
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_12",
+   "Position": [
+    60,
+    1,
+    72
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_13",
+   "Position": [
+    136,
+    1,
+    50
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_14",
+   "Position": [
+    154,
+    1,
+    60
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_15",
+   "Position": [
+    12,
+    1,
+    82
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_16",
+   "Position": [
+    36,
+    1,
+    82
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_17",
+   "Position": [
+    124,
+    1,
+    82
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_18",
+   "Position": [
+    154,
+    1,
+    82
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_19",
+   "Position": [
+    30,
+    1,
+    104
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "PatrolPoint_20",
+   "Position": [
+    140,
+    1,
+    100
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "RecoverySpawn_01",
+   "Position": [
+    8,
+    1,
+    92
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "RecoverySpawn"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "RecoverySpawn_02",
+   "Position": [
+    14,
+    1,
+    92
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "RecoverySpawn"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "RecoverySpawn_03",
+   "Position": [
+    20,
+    1,
+    92
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "RecoverySpawn"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "RecoverySpawn_04",
+   "Position": [
+    26,
+    1,
+    92
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "RecoverySpawn"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "FigureSpot_01",
+   "Position": [
+    4,
+    1,
+    38
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "FigureSpot"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "FigureSpot_02",
+   "Position": [
+    156,
+    1,
+    38
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "FigureSpot"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "FigureSpot_03",
+   "Position": [
+    6,
+    1,
+    48
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "FigureSpot"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "FigureSpot_04",
+   "Position": [
+    154,
+    1,
+    72
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "FigureSpot"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "FigureSpot_05",
+   "Position": [
+    156,
+    1,
+    82
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "FigureSpot"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "FigureSpot_06",
+   "Position": [
+    4,
+    1,
+    82
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "FigureSpot"
+   ]
+  },
+  {
+   "Attributes": [],
+   "Name": "EnemySpawn_01",
+   "Position": [
+    154,
+    1,
+    82
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "EnemySpawn"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsLandmark": true
+   },
+   "Name": "PatrolPoint_21",
+   "Position": [
+    -31,
+    1,
+    60
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsLandmark": true
+   },
+   "Name": "PatrolPoint_22",
+   "Position": [
+    180,
+    1,
+    52
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  },
+  {
+   "Attributes": {
+    "IsLandmark": true
+   },
+   "Name": "PatrolPoint_23",
+   "Position": [
+    9,
+    1,
+    121
+   ],
+   "Size": [
+    1,
+    1,
+    1
+   ],
+   "Tags": [
+    "PatrolPoint"
+   ]
+  }
+ ]
+}

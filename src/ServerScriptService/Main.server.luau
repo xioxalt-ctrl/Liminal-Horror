@@ -6,7 +6,13 @@
 local services = script.Parent:WaitForChild("Services")
 
 -- Add a service's name here when its module exists.
-local SERVICE_ORDER: { string } = { "InteractionService" }
+local SERVICE_ORDER: { string } = {
+	"LayoutService",
+	"RunFlowService",
+	"InteractionService",
+	"FlashlightService",
+	"NoiseService",
+}
 
 local loaded: { any } = {}
 for _, name in SERVICE_ORDER do

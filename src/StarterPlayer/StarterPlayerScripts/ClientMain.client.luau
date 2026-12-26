@@ -6,7 +6,7 @@
 local controllers = script.Parent:WaitForChild("Controllers")
 
 -- Add a controller's name here when its module exists.
-local CONTROLLER_ORDER: { string } = { "CameraController", "DoorController" }
+local CONTROLLER_ORDER: { string } = { "CameraController", "DoorController", "FlashlightController", "LightController", "HudController" }
 
 local loaded: { any } = {}
 for _, name in CONTROLLER_ORDER do

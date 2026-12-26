@@ -40,6 +40,16 @@ local function isDoorwayOccupied(blocker: BasePart): boolean
 	return #workspace:GetPartBoundsInBox(blocker.CFrame, size, params) > 0
 end
 
+-- For server systems that move doors themselves: the enemy, the exit and the run reset.
+function DoorInteraction.SetOpen(door: Instance, isOpen: boolean, fromPosition: Vector3?)
+	if fromPosition then
+		local side = getBlocker(door).CFrame:PointToObjectSpace(fromPosition).Z
+		door:SetAttribute("SwingDirection", if side >= 0 then 1 else -1)
+	end
+	door:SetAttribute("IsOpen", isOpen)
+	applySolid(door)
+end
+
 function DoorInteraction.GetPromptParent(door: Instance): BasePart
 	return getBlocker(door)
 end

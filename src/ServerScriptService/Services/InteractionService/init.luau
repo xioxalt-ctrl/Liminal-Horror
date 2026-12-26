@@ -16,7 +16,13 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local InteractionConfig = require(ReplicatedStorage.Shared.Config.InteractionConfig)
 
-local HANDLER_NAMES = { "DoorInteraction" }
+local HANDLER_NAMES = {
+	"DoorInteraction",
+	"PickupInteraction",
+	"DocumentInteraction",
+	"BreakerInteraction",
+	"BadgeReaderInteraction",
+}
 
 local InteractionService = {}
 
@@ -34,7 +40,12 @@ local function canInteract(player: Player, object: Instance, promptParent: BaseP
 	if character == nil or root == nil or humanoid == nil or humanoid.Health <= 0 then
 		return false
 	end
-	local offset = promptParent.Position - root.Position
+	if object:GetAttribute("IsAvailable") == false then
+		return false
+	end
+	local head = character:FindFirstChild("Head") :: BasePart?
+	local eye = if head then head.Position else root.Position
+	local offset = promptParent.Position - eye
 	if offset.Magnitude > InteractionConfig.MaxDistance + InteractionConfig.DistanceTolerance then
 		return false
 	end
@@ -44,15 +55,20 @@ local function canInteract(player: Player, object: Instance, promptParent: BaseP
 			table.insert(ignored, other.Character)
 		end
 	end
+	-- Furniture never blocks a reach; walls and doors do. The builder tags the Furniture folder.
+	for _, furniture in CollectionService:GetTagged("ReachThrough") do
+		table.insert(ignored, furniture)
+	end
 	local params = RaycastParams.new()
 	params.FilterType = Enum.RaycastFilterType.Exclude
 	params.FilterDescendantsInstances = ignored
 	params.RespectCanCollide = true
-	return workspace:Raycast(root.Position, offset, params) == nil
+	return workspace:Raycast(eye, offset, params) == nil
 end
 
 local function refreshPrompt(handler: any, object: Instance, prompt: ProximityPrompt)
 	prompt.ActionText, prompt.ObjectText = handler.GetPromptText(object)
+	prompt.Enabled = object:GetAttribute("IsAvailable") ~= false
 end
 
 local function bind(handler: any, object: Instance)
