@@ -1,0 +1,38 @@
+{
+  "tree": {
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "LiminalHorror": {
+          "$ignoreUnknownInstances": true,
+          "$path": "src/client"
+        },
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true
+      },
+      "$ignoreUnknownInstances": true
+    },
+    "ReplicatedStorage": {
+      "LiminalHorror": {
+        "$ignoreUnknownInstances": true,
+        "$path": "src/shared"
+      },
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true
+    },
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "ServerScriptService": {
+      "LiminalHorror": {
+        "$ignoreUnknownInstances": true,
+        "$path": "src/server"
+      },
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true
+    }
+  },
+  "servePlaceIds": [
+    73004950344447
+  ],
+  "name": "Liminal Horror"
+}
