@@ -37,8 +37,8 @@ are both Scripts, with RunContext set to Client and Server.
 | Flashlight, battery, HUD (stamina, battery, objective, badge, documents) | Built. Battery pickup tested solo. Beams seen by teammates are not tested |
 | Objective, badges, exit, ending, reset | Done. Full run and reset tested solo. Not tested with 2 or more players |
 | Changing corridor and hidden room | Done. Both swaps happened unseen in a solo run. Not tested with 2 or more players |
-| Being caught (`RunFlowService.CatchPlayer`) | **Written, never run.** Nothing calls it until there is an enemy |
-| Noise (`NoiseService`) | Written. A removed test enemy listened to it, but hearing itself was not tested |
+| Being caught (`RunFlowService.CatchPlayer`) | Works when called from a test script (solo): badge dropped, battery halved, moved to the break room, second call ignored. Nothing calls it until there is an enemy |
+| Noise (`NoiseService`) | Door noise reaches a listener. Footstep noise is written but not tested |
 | Enemy | **Coworker.** Not in the game |
 
 ### What is left, in order
